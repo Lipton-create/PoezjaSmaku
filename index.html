@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poezja Smaku — Cukiernio-Kawiarnia w Zamościu | ul. Lipska 59A</title>
+<meta name="description" content="Poezja Smaku – cukiernio-kawiarnia w Zamościu przy ul. Lipskiej 59A. Domowe ciasta i torty na zamówienie, lody, gofry, kawa, piwo regionalne i pizza z pieca. Ocena 4,6/5 (162 opinie). Otwarte codziennie.">
+<meta name="keywords" content="cukiernia Zamość, kawiarnia Zamość, torty na zamówienie Zamość, pizza Zamość, gofry Zamość, Poezja Smaku, Lipska 59A">
+<meta property="og:title" content="Poezja Smaku — Cukiernio-Kawiarnia w Zamościu">
+<meta property="og:description" content="Domowe ciasta, lody, gofry, kawa, piwo regionalne i pizza z pieca. Zajrzyj na ul. Lipską 59A w Zamościu.">
+<meta property="og:type" content="restaurant.menu">
+<meta property="og:locale" content="pl_PL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,480;0,9..144,600;1,9..144,480;1,9..144,600&family=Karla:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["CafeOrCoffeeShop","Bakery"],
+  "name": "Poezja Smaku - Cukiernio-Kawiarnia",
+  "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80",
+  "telephone": "+48600650677",
+  "priceRange": "20-40 PLN",
+  "servesCuisine": ["Polska", "Pizza", "Desery", "Cukiernia"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Lipska 59A",
+    "addressLocality": "Zamość",
+    "postalCode": "22-400",
+    "addressCountry": "PL"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "162"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "21:00" }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/poezja.smaku.kawiarnia/",
+    "https://www.facebook.com/people/Poezja-Smaku-Cukiernio-Kawiarnia/100063520693972/"
+  ]
+}
+</script>
+<style>
+  :root{
+    --cream:#F6EFE3;
+    --paper:#FCF8EF;
+    --wine:#5C1A2E;
+    --wine-dark:#3A0F1D;
+    --gold:#C89B3C;
+    --gold-light:#E7CE94;
+    --ink:#2A1810;
+    --rose:#D98A9C;
+    --rose-light:#F1D9DD;
+    --green:#4C7A4C;
+    --red:#A6413B;
+    --font-display:'Fraunces', serif;
+    --font-body:'Karla', sans-serif;
+    --font-hand:'Caveat', cursive;
+    --shadow: 0 20px 45px -20px rgba(42,24,16,0.35);
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    font-family:var(--font-body);
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; }
+  h1,h2,h3{ font-family:var(--font-display); margin:0; }
+  .container{ max-width:1180px; margin:0 auto; padding:0 clamp(1.2rem, 4vw, 2.5rem); }
+  .eyebrow{
+    font-family:var(--font-body);
+    text-transform:uppercase;
+    letter-spacing:.16em;
+    font-size:.72rem;
+    font-weight:700;
+    color:var(--wine);
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:.5rem;
+    padding:.85rem 1.6rem;
+    border-radius:100px;
+    font-family:var(--font-body);
+    font-weight:700;
+    font-size:.95rem;
+    text-decoration:none;
+    border:2px solid transparent;
+    cursor:pointer;
+    transition:transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease;
+  }
+  .btn:hover{ transform:translateY(-3px); }
+  .btn-primary{ background:var(--gold); color:var(--wine-dark); box-shadow:0 12px 25px -10px rgba(200,155,60,0.7);}
+  .btn-primary:hover{ box-shadow:0 16px 30px -8px rgba(200,155,60,0.85); }
+  .btn-ghost{ background:transparent; border-color:rgba(246,239,227,0.6); color:var(--cream); }
+  .btn-ghost:hover{ background:rgba(246,239,227,0.12); }
+  .btn-outline{ background:transparent; border-color:var(--wine); color:var(--wine); }
+  .btn-outline:hover{ background:var(--wine); color:var(--cream); }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(252,248,239,0.75);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(42,24,16,0.08);
+    transition:padding .3s ease, box-shadow .3s ease;
+  }
+  header.scrolled{ box-shadow:0 10px 30px -18px rgba(42,24,16,0.4); }
+  .nav-inner{ display:flex; align-items:center; justify-content:space-between; padding:1.1rem 0; transition:padding .3s ease; }
+  header.scrolled .nav-inner{ padding:.65rem 0; }
+  .logo{ font-family:var(--font-display); font-style:italic; font-weight:600; font-size:1.4rem; color:var(--wine); text-decoration:none; }
+  .nav-links{ display:flex; gap:1.8rem; list-style:none; margin:0; padding:0; font-size:.92rem; font-weight:600; }
+  .nav-links a{ text-decoration:none; color:var(--ink); position:relative; padding-bottom:3px; }
+  .nav-links a::after{ content:''; position:absolute; left:0; bottom:0; width:0; height:2px; background:var(--gold); transition:width .3s ease; }
+  .nav-links a:hover::after{ width:100%; }
+  .nav-right{ display:flex; align-items:center; gap:1.1rem; }
+  .status-pill{ display:flex; align-items:center; gap:.5rem; font-size:.82rem; font-weight:700; }
+  .dot{ width:9px; height:9px; border-radius:50%; background:var(--green); box-shadow:0 0 0 0 rgba(76,122,76,.6); animation:pulse 2.2s infinite; }
+  .dot.closed{ background:var(--red); animation:pulseRed 2.2s infinite; }
+  @keyframes pulse{ 0%{box-shadow:0 0 0 0 rgba(76,122,76,.55);} 70%{box-shadow:0 0 0 8px rgba(76,122,76,0);} 100%{box-shadow:0 0 0 0 rgba(76,122,76,0);} }
+  @keyframes pulseRed{ 0%{box-shadow:0 0 0 0 rgba(166,65,59,.55);} 70%{box-shadow:0 0 0 8px rgba(166,65,59,0);} 100%{box-shadow:0 0 0 0 rgba(166,65,59,0);} }
+  .burger{ display:none; background:none; border:none; cursor:pointer; padding:.3rem; }
+  .burger span{ display:block; width:24px; height:2px; background:var(--ink); margin:5px 0; transition:.3s; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding-top:5.5rem;
+    background:
+      linear-gradient(180deg, rgba(58,15,29,.55) 0%, rgba(42,24,16,.72) 55%, rgba(42,24,16,.92) 100%),
+      url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=80') center/cover fixed;
+    color:var(--cream);
+  }
+  .hero-content{ max-width:680px; }
+  .hero .eyebrow{ color:var(--gold-light); }
+  .hero h1{
+    font-size:clamp(3rem, 8vw, 5.6rem);
+    font-style:italic;
+    font-weight:600;
+    line-height:.98;
+    margin:.6rem 0 1rem;
+    overflow:hidden;
+  }
+  .hero h1 span{ display:inline-block; opacity:0; transform:translateY(60px); animation:riseIn 1s cubic-bezier(.2,.8,.2,1) forwards; }
+  .hero h1 span:nth-child(1){ animation-delay:.15s; }
+  .hero h1 span:nth-child(2){ animation-delay:.35s; }
+  @keyframes riseIn{ to{ opacity:1; transform:translateY(0); } }
+  .hero p.lead{
+    font-size:1.15rem; max-width:520px; color:rgba(246,239,227,.92);
+    opacity:0; animation:fadeUp 1s ease forwards; animation-delay:.75s;
+  }
+  .hero-cta{ display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.8rem; opacity:0; animation:fadeUp 1s ease forwards; animation-delay:1s; }
+  .hero-rating{
+    margin-top:2.4rem; display:inline-flex; align-items:center; gap:.7rem;
+    background:rgba(246,239,227,.1); border:1px solid rgba(246,239,227,.25);
+    padding:.6rem 1.1rem; border-radius:100px; font-size:.9rem;
+    opacity:0; animation:fadeUp 1s ease forwards; animation-delay:1.2s;
+  }
+  .stars{ color:var(--gold-light); letter-spacing:1px; }
+  @keyframes fadeUp{ from{opacity:0; transform:translateY(18px);} to{opacity:1; transform:translateY(0);} }
+
+  .scroll-cue{
+    position:absolute; bottom:2.2rem; left:50%; transform:translateX(-50%);
+    color:rgba(246,239,227,.75); font-size:.75rem; letter-spacing:.14em; text-transform:uppercase;
+    display:flex; flex-direction:column; align-items:center; gap:.4rem;
+  }
+  .scroll-cue .line{ width:1px; height:34px; background:rgba(246,239,227,.5); animation:scrollLine 1.8s ease-in-out infinite; }
+  @keyframes scrollLine{ 0%{transform:scaleY(0); transform-origin:top;} 50%{transform:scaleY(1); transform-origin:top;} 50.1%{transform-origin:bottom;} 100%{transform:scaleY(0); transform-origin:bottom;} }
+
+  /* steam */
+  .steam{ position:absolute; right:8%; bottom:14%; width:60px; height:90px; opacity:.5; display:none; }
+  .steam span{ position:absolute; bottom:0; width:6px; height:6px; border-radius:50%; background:var(--gold-light); filter:blur(2px); animation:steamRise 3.2s infinite ease-in; }
+  .steam span:nth-child(2){ left:16px; animation-delay:.8s; }
+  .steam span:nth-child(3){ left:30px; animation-delay:1.6s; }
+  @keyframes steamRise{ 0%{ transform:translateY(0) scale(1); opacity:.7;} 100%{ transform:translateY(-80px) scale(2.2); opacity:0;} }
+
+  /* ---------- STANZA (poem) ---------- */
+  .stanza{
+    font-family:var(--font-hand);
+    font-size:1.5rem;
+    line-height:1.35;
+    color:var(--wine);
+    max-width:280px;
+    opacity:0; transform:translateY(20px) rotate(-1.5deg);
+    transition:opacity .8s ease, transform .8s ease;
+  }
+  .stanza.in-view{ opacity:1; transform:translateY(0) rotate(-1.5deg); }
+  .stanza::before{ content:'“'; font-size:2rem; color:var(--gold); }
+
+  /* ---------- GENERIC SECTION ---------- */
+  section{ padding:clamp(4rem,8vw,7rem) 0; position:relative; }
+  .section-head{ max-width:640px; margin-bottom:2.6rem; }
+  .section-head h2{ font-size:clamp(2rem,4vw,2.8rem); font-weight:600; margin-top:.4rem; }
+
+  .reveal{ opacity:0; transform:translateY(28px); transition:opacity .8s ease, transform .8s ease; }
+  .reveal.in-view{ opacity:1; transform:translateY(0); }
+
+  /* About */
+  .about{ background:var(--paper); }
+  .about-grid{ display:grid; grid-template-columns:0.85fr 1.15fr; gap:3.5rem; align-items:center; }
+  .about-text p{ font-size:1.05rem; color:#4a3527; }
+  .about-images{ position:relative; height:420px; }
+  .about-images img{ position:absolute; border-radius:14px; box-shadow:var(--shadow); object-fit:cover; }
+  .about-images .img1{ width:68%; height:78%; top:0; left:0; }
+  .about-images .img2{ width:52%; height:52%; bottom:0; right:0; border:6px solid var(--paper); transform:rotate(3deg); }
+  .about-images img:hover{ transform:scale(1.02) rotate(0deg); transition:transform .4s ease; }
+
+  /* Menu categories */
+  .menu-item{ display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center; padding:3.4rem 0; border-bottom:1px solid rgba(42,24,16,0.08); }
+  .menu-item:last-child{ border-bottom:none; }
+  .menu-item.reverse .menu-media{ order:2; }
+  .menu-media{ position:relative; overflow:hidden; border-radius:18px; box-shadow:var(--shadow); aspect-ratio:4/3; }
+  .menu-media img{ width:100%; height:100%; object-fit:cover; transition:transform .7s ease; }
+  .menu-media:hover img{ transform:scale(1.08); }
+  .menu-text h3{ font-size:clamp(1.6rem,3vw,2.2rem); font-weight:600; margin:.5rem 0 1rem; }
+  .menu-text p{ color:#4a3527; margin-bottom:1.2rem; }
+  .tags{ display:flex; flex-wrap:wrap; gap:.55rem; margin-bottom:1.4rem; }
+  .tag{ background:var(--rose-light); color:var(--wine); font-size:.8rem; font-weight:700; padding:.4rem .9rem; border-radius:100px; }
+  .quote-card{ background:var(--cream); border-left:3px solid var(--gold); padding:1rem 1.2rem; border-radius:8px; font-size:.95rem; margin-top:1rem; }
+  .quote-card .who{ display:block; margin-top:.5rem; font-weight:700; color:var(--wine); font-size:.85rem; }
+
+  /* Hours & location */
+  .hours-section{ background:var(--wine); color:var(--cream); }
+  .hours-section .eyebrow{ color:var(--gold-light); }
+  .hours-grid{ display:grid; grid-template-columns:1fr 1fr; gap:3.5rem; align-items:start; }
+  table.hours{ width:100%; border-collapse:collapse; font-size:1rem; margin-top:1.4rem; }
+  table.hours td{ padding:.6rem 0; border-bottom:1px solid rgba(246,239,227,0.15); }
+  table.hours td:last-child{ text-align:right; font-weight:700; }
+  table.hours tr.today{ color:var(--gold-light); font-weight:700; }
+  table.hours tr.today td{ border-bottom-color:rgba(231,206,148,0.4); }
+  .info-list{ list-style:none; padding:0; margin:1.6rem 0 0; display:flex; flex-direction:column; gap:.8rem; font-size:.98rem; }
+  .info-list li{ display:flex; gap:.7rem; align-items:flex-start; }
+  .map-wrap{ border-radius:16px; overflow:hidden; box-shadow:var(--shadow); height:340px; filter:sepia(.15) saturate(1.1); }
+  .map-wrap iframe{ width:100%; height:100%; border:0; }
+
+  /* Reviews */
+  .reviews{ background:var(--paper); }
+  .review-top{ display:flex; align-items:center; gap:1.4rem; margin-bottom:2.6rem; flex-wrap:wrap; }
+  .rating-badge{ background:var(--wine); color:var(--cream); border-radius:16px; padding:1rem 1.4rem; text-align:center; min-width:120px; }
+  .rating-badge .num{ font-family:var(--font-display); font-size:2.2rem; font-weight:600; }
+  .review-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:1.6rem; }
+  .review-card{ background:var(--cream); border-radius:16px; padding:1.6rem; box-shadow:0 15px 30px -22px rgba(42,24,16,.4); }
+  .review-card .stars{ color:var(--gold); }
+  .review-card p{ margin:.8rem 0 1rem; color:#4a3527; }
+  .review-card .name{ font-weight:700; color:var(--wine); font-size:.92rem; }
+
+  /* Footer */
+  footer{ background:var(--wine-dark); color:rgba(246,239,227,.85); padding:3.5rem 0 1.5rem; }
+  .footer-grid{ display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:2.5rem; padding-bottom:2rem; border-bottom:1px solid rgba(246,239,227,.12); }
+  footer .logo{ color:var(--cream); }
+  footer h4{ font-family:var(--font-body); font-size:.85rem; letter-spacing:.1em; text-transform:uppercase; color:var(--gold-light); margin-bottom:.9rem; }
+  footer ul{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:.55rem; font-size:.92rem; }
+  footer a{ text-decoration:none; }
+  footer a:hover{ color:var(--gold-light); }
+  .bottom-bar{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:.6rem; padding-top:1.4rem; font-size:.82rem; color:rgba(246,239,227,.55); }
+
+  /* Floating call button (mobile) */
+  .float-call{ position:fixed; bottom:1.2rem; right:1.2rem; z-index:90; display:none; align-items:center; gap:.5rem; background:var(--gold); color:var(--wine-dark); padding:.9rem 1.3rem; border-radius:100px; text-decoration:none; font-weight:700; box-shadow:0 14px 30px -10px rgba(0,0,0,.4); animation:floatPulse 2.4s infinite; }
+  @keyframes floatPulse{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-5px);} }
+
+  @media (max-width:920px){
+    .about-grid, .hours-grid{ grid-template-columns:1fr; }
+    .about-images{ height:320px; margin-top:1rem; }
+    .menu-item, .menu-item.reverse{ grid-template-columns:1fr; }
+    .menu-item.reverse .menu-media{ order:0; }
+    .review-grid{ grid-template-columns:1fr; }
+    .footer-grid{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:720px){
+    .nav-links{ position:fixed; top:0; right:0; height:100vh; width:min(78vw,320px); background:var(--paper); flex-direction:column; padding:6.5rem 2rem 2rem; gap:1.5rem; transform:translateX(100%); transition:transform .35s ease; box-shadow:-20px 0 40px rgba(0,0,0,.15); }
+    .nav-links.open{ transform:translateX(0); }
+    .burger{ display:block; }
+    .status-pill span.status-text{ display:none; }
+    .float-call{ display:inline-flex; }
+    .footer-grid{ grid-template-columns:1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; }
+    .reveal, .stanza{ opacity:1; transform:none; }
+  }
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <div class="container nav-inner">
+    <a href="#hero" class="logo">Poezja Smaku</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#o-nas">O nas</a></li>
+      <li><a href="#ciasta">Ciasta i torty</a></li>
+      <li><a href="#lody">Lody i gofry</a></li>
+      <li><a href="#pizza">Pizza z pieca</a></li>
+      <li><a href="#opinie">Opinie</a></li>
+      <li><a href="#kontakt">Godziny i dojazd</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="status-pill">
+        <span class="dot" id="statusDot"></span>
+        <span class="status-text" id="statusText">sprawdzam…</span>
+      </div>
+      <a href="tel:+48600650677" class="btn btn-outline" style="padding:.6rem 1.1rem;">Zadzwoń</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="container hero-content">
+    <p class="eyebrow">Cukiernio-Kawiarnia · ul. Lipska 59A, Zamość</p>
+    <h1><span>Poezja</span><br><span>Smaku</span></h1>
+    <p class="lead">Domowe ciasta, torty na zamówienie, lody, gofry, kawa i pizza prosto z pieca — w miejscu, do którego wraca się nie tylko na chwilę.</p>
+    <div class="hero-cta">
+      <a href="tel:+48600650677" class="btn btn-primary">📞 Zadzwoń i zarezerwuj stolik</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Poezja+Smaku+Cukiernio-Kawiarnia+Lipska+59A+Zamo%C5%9B%C4%87" target="_blank" rel="noopener" class="btn btn-ghost">Wyznacz trasę →</a>
+    </div>
+    <div class="hero-rating">
+      <span class="stars">★★★★★</span>
+      <span><strong>4,6 / 5</strong> na podstawie 162 opinii Google</span>
+    </div>
+  </div>
+  <div class="steam"><span></span><span></span><span></span></div>
+  <div class="scroll-cue"><span>przewiń</span><span class="line"></span></div>
+</section>
+
+<section class="about" id="o-nas">
+  <div class="container about-grid">
+    <div>
+      <blockquote class="stanza reveal">Pachnie kawą i wanilią,<br>Zamość budzi się od rana —<br>tu, na rogu Lipskiej, czeka<br>słodka chwila, niespisana.</blockquote>
+      <div class="about-text reveal" style="margin-top:1.6rem;">
+        <p class="eyebrow">Nasza historia</p>
+        <h2 style="font-size:clamp(1.8rem,3.5vw,2.4rem); margin:.5rem 0 1.1rem;">Smak, który zna już całe miasto</h2>
+        <p>Poezja Smaku to rodzinna cukiernio-kawiarnia przy ul. Lipskiej 59A — przytulne miejsce, gdzie domowe wypieki spotykają się z dobrą kawą, chłodnym piwem regionalnym i pizzą prosto z pieca. Nasza główna cukiernia działa też przy ul. Lubelskiej 48 w Zamościu, pod tą samą nazwą — jeśli znacie stamtąd nasze ciasta, tutaj poczujecie się jak u siebie.</p>
+        <p>Wpadnijcie na chwilę przy stoliku, na tort z okazji urodzin albo na niedzielny obiad z rodziną — u nas zawsze znajdzie się miejsce.</p>
+      </div>
+    </div>
+    <div class="about-images reveal">
+      <img class="img1" src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=900&q=80" alt="Świeże domowe wypieki w cukierni Poezja Smaku">
+      <img class="img2" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80" alt="Przytulne wnętrze kawiarni Poezja Smaku w Zamościu">
+    </div>
+  </div>
+</section>
+
+<section id="ciasta">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Rozdział pierwszy</p>
+      <h2>Ciasta i torty na zamówienie</h2>
+    </div>
+    <div class="menu-item">
+      <div class="menu-media reveal">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Tort czekoladowo-wiśniowy na zamówienie">
+      </div>
+      <div class="menu-text reveal">
+        <blockquote class="stanza reveal">Wiśnia tonie w czekoladzie,<br>róż na torcie dla dziecka rośnie —<br>każdy tort to mała historia,<br>upieczona z myślą o gościu.</blockquote>
+        <h3>Torty na każdą okazję</h3>
+        <p>Sernik, szarlotka, ciasto czekoladowo-wiśniowe i torty z niestandardowym nadzieniem — wszystko pieczemy na miejscu, według własnych receptur. Torty na urodziny, komunie i wesela przygotowujemy na indywidualne zamówienie, z dokładnie takim wzorem i smakiem, jaki sobie wymarzycie.</p>
+        <div class="tags">
+          <span class="tag">Torty na zamówienie</span>
+          <span class="tag">Sernik</span>
+          <span class="tag">Szarlotka</span>
+          <span class="tag">Ciasto wiśniowo-czekoladowe</span>
+        </div>
+        <div class="quote-card">„Zamawialiśmy tort na 5. urodziny córki — różowy, w króliczki, z nadzieniem wiśniowo-czekoladowym. Dzieci były zachwycone, a smak dorównał wyglądowi.”<span class="who">— Kasia, mama jubilatki · ★★★★★</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lody" style="background:var(--paper);">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Rozdział drugi</p>
+      <h2>Lody i gofry</h2>
+    </div>
+    <div class="menu-item reverse">
+      <div class="menu-media reveal">
+        <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=900&q=80" alt="Gofry z owocami i bitą śmietaną">
+      </div>
+      <div class="menu-text reveal">
+        <blockquote class="stanza reveal">Chłodny lód na ciepłym gofrze,<br>owoc, bita śmietana, miód —<br>lato mieszka tu przez cały rok,<br>wystarczy przekroczyć próg.</blockquote>
+        <h3>Chwila słodkiego lata</h3>
+        <p>Puszyste gofry z owocami sezonowymi, bitą śmietaną i domowymi sosami, a do tego kulki lodów w klasycznych i sezonowych smakach. Idealne na rodzinne popołudnie albo małą przerwę w ciągu dnia — niezależnie od pogody za oknem.</p>
+        <div class="tags">
+          <span class="tag">Gofry belgijskie</span>
+          <span class="tag">Lody rzemieślnicze</span>
+          <span class="tag">Desery sezonowe</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kawa">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Rozdział trzeci</p>
+      <h2>Kawa i piwo regionalne</h2>
+    </div>
+    <div class="menu-item">
+      <div class="menu-media reveal">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80" alt="Kawa podana w kawiarni Poezja Smaku">
+      </div>
+      <div class="menu-text reveal">
+        <blockquote class="stanza reveal">Filiżanka parująca złotem,<br>kufel chłodny, piana jak śnieg —<br>przy jednym stoliku, bez pośpiechu,<br>mija godzina, potem dwie.</blockquote>
+        <h3>Bez pośpiechu, przy dobrej kawie</h3>
+        <p>Najwięcej gości odwiedza nas około południa — jeśli lubicie ciszę, zajrzyjcie wcześniej; jeśli wolicie gwar rozmów przy sąsiednim stoliku, to właśnie najlepsza pora. Zwykle zostaje się tu od kwadransa do godziny — a i tak zawsze o kilka minut dłużej, niż się planowało.</p>
+        <div class="tags">
+          <span class="tag">Kawa</span>
+          <span class="tag">Piwo regionalne</span>
+          <span class="tag">Ogródek</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pizza" style="background:var(--paper);">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Rozdział czwarty</p>
+      <h2>Pizza z pieca</h2>
+    </div>
+    <div class="menu-item reverse">
+      <div class="menu-media reveal">
+        <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=900&q=80" alt="Pizza prosto z pieca w Poezja Smaku">
+      </div>
+      <div class="menu-text reveal">
+        <blockquote class="stanza reveal">Piec huczy żarem jak ognisko,<br>skwierczy ser, pachnie bazylia —<br>kto wpadł tu tylko na rower,<br>zostaje na całą niedzielę.</blockquote>
+        <h3>Niespodzianka dla niedowiarków</h3>
+        <p>Szyld mówi „cukiernio-kawiarnia”, więc niejeden gość mija nas najpierw z zaskoczeniem — dopóki nie spróbuje pizzy prosto z pieca. To jedna z tych rzeczy, o których trzeba usłyszeć od innych, żeby zawrócić i sprawdzić samemu.</p>
+        <div class="quote-card">„Mijaliśmy to miejsce na rowerach, myśląc, że to tylko cukiernia — a wróciliśmy, bo w opiniach ludzie pisali o świetnej pizzy. Dobrze, że zawróciliśmy.”<span class="who">— Sonia, odkrywczyni na rowerze · ★★★★★</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="opinie">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Głosy gości</p>
+      <h2>Sto sześćdziesiąt dwie opowieści</h2>
+    </div>
+    <div class="review-top reveal">
+      <div class="rating-badge">
+        <div class="num">4,6</div>
+        <div class="stars">★★★★★</div>
+        <div style="font-size:.8rem; margin-top:.2rem;">162 opinie Google</div>
+      </div>
+      <p style="max-width:480px; color:#4a3527; margin:0;">Każda wizyta to inna historia — czyjeś urodziny, przypadkowe odkrycie na rowerze, sobotni obiad z dziećmi. A Twoja? Jeszcze nienapisana.</p>
+    </div>
+    <div class="review-grid">
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>„Zamawialiśmy tort na 5. urodziny córki — różowy, w króliczki, z nadzieniem wiśniowo-czekoladowym. Efekt przerósł oczekiwania, gorąco polecam zamawianie tortów właśnie tutaj.”</p>
+        <div class="name">Kasia D.</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>„Baner z napisem „cukiernio-kawiarnia” niemal nas zmylił — wróciliśmy specjalnie po pizzę, o której czytaliśmy w opiniach. Poza nią duży wybór ciast i miła obsługa.”</p>
+        <div class="name">Sonia R.</div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:2.4rem;">
+      <a href="https://www.google.com/maps/search/?api=1&query=Poezja+Smaku+Cukiernio-Kawiarnia+Lipska+59A+Zamo%C5%9B%C4%87" target="_blank" rel="noopener" class="btn btn-outline">Zobacz wszystkie opinie na Google</a>
+    </div>
+  </div>
+</section>
+
+<section class="hours-section" id="kontakt">
+  <div class="container hours-grid">
+    <div class="reveal">
+      <p class="eyebrow">Ostatnia strofa</p>
+      <blockquote class="stanza reveal" style="color:var(--gold-light);">Sto sześćdziesiąt dwie opowieści,<br>każda inna, każda prawdziwa —<br>a Twoja? Jeszcze nienapisana —<br>napisz ją, wpadając na kawę.</blockquote>
+      <h2 style="margin-top:1.6rem; font-size:clamp(1.8rem,3.5vw,2.4rem);">Godziny otwarcia</h2>
+      <table class="hours" id="hoursTable">
+        <tr data-day="1"><td>Poniedziałek</td><td>09:00–21:00</td></tr>
+        <tr data-day="2"><td>Wtorek</td><td>09:00–21:00</td></tr>
+        <tr data-day="3"><td>Środa</td><td>09:00–21:00</td></tr>
+        <tr data-day="4"><td>Czwartek</td><td>09:00–21:00</td></tr>
+        <tr data-day="5"><td>Piątek</td><td>09:00–21:00</td></tr>
+        <tr data-day="6"><td>Sobota</td><td>09:00–21:00</td></tr>
+        <tr data-day="0"><td>Niedziela</td><td>10:00–21:00</td></tr>
+      </table>
+      <ul class="info-list">
+        <li>📍 ul. Lipska 59A, 22-400 Zamość <em style="opacity:.7;">(druga lokalizacja: cukiernia przy ul. Lubelskiej 48)</em></li>
+        <li>📞 <a href="tel:+48600650677">600 650 677</a></li>
+        <li>💳 20–40 zł za osobę · dostępny ogródek i dania na wynos</li>
+      </ul>
+      <div class="hero-cta" style="margin-top:1.8rem;">
+        <a href="tel:+48600650677" class="btn btn-primary">Zadzwoń teraz</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Poezja+Smaku+Cukiernio-Kawiarnia+Lipska+59A+Zamo%C5%9B%C4%87" target="_blank" rel="noopener" class="btn btn-ghost">Wyznacz trasę →</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=Poezja+Smaku+Cukiernio-Kawiarnia,+Lipska+59A,+22-400+Zamo%C5%9B%C4%87&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa dojazdu do Poezja Smaku"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#hero" class="logo">Poezja Smaku</a>
+        <p style="max-width:280px; margin-top:1rem; font-size:.92rem;">Cukiernio-kawiarnia w Zamościu. Ciasta, torty na zamówienie, lody, gofry, kawa, piwo regionalne i pizza z pieca.</p>
+      </div>
+      <div>
+        <h4>Nawigacja</h4>
+        <ul>
+          <li><a href="#o-nas">O nas</a></li>
+          <li><a href="#ciasta">Ciasta i torty</a></li>
+          <li><a href="#pizza">Pizza z pieca</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Godziny i dojazd</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="tel:+48600650677">600 650 677</a></li>
+          <li>ul. Lipska 59A, 22-400 Zamość</li>
+          <li><a href="https://www.instagram.com/poezja.smaku.kawiarnia/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/people/Poezja-Smaku-Cukiernio-Kawiarnia/100063520693972/" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <span>© Poezja Smaku · Cukiernio-Kawiarnia, Zamość</span>
+      <span></span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+48600650677" class="float-call">📞 Zadzwoń</a>
+
+<script>
+  // Header shrink on scroll
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal, .stanza');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Opening hours: 0=Sun..6=Sat, matches table data-day and JS Date.getDay()
+  const hours = { 0:[10,21], 1:[9,21], 2:[9,21], 3:[9,21], 4:[9,21], 5:[9,21], 6:[9,21] };
+  function updateStatus(){
+    const now = new Date();
+    const day = now.getDay();
+    const h = now.getHours() + now.getMinutes()/60;
+    const [open, close] = hours[day];
+    const isOpen = h >= open && h < close;
+    const dot = document.getElementById('statusDot');
+    const text = document.getElementById('statusText');
+    dot.classList.toggle('closed', !isOpen);
+    text.textContent = isOpen
+      ? `Otwarte · zamyka o ${String(close).padStart(2,'0')}:00`
+      : `Zamknięte · otwiera o ${String(open).padStart(2,'0')}:00`;
+    document.querySelectorAll('#hoursTable tr').forEach(tr => {
+      tr.classList.toggle('today', parseInt(tr.dataset.day) === day);
+    });
+  }
+  updateStatus();
+  setInterval(updateStatus, 60000);
+</script>
+
+</body>
+</html>
